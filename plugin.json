@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kling-ai",
+  "version": "1.5.2",
+  "description": "Official Kling AI Global remote MCP plugin and multimodal creative skills for Hermes Agent. Generate and edit images, create videos, generate and edit audio, manage Elements and saved voices, use motion control, and track tasks via OAuth.",
+  "author": {
+    "name": "KLING AI Pte Ltd",
+    "email": "chenweibiao@kling.ai",
+    "url": "https://kling.ai/"
+  },
+  "homepage": "https://kling.ai/app/mcp/guide",
+  "repository": "https://github.com/klingai-developer/kling-ai-hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "kling",
+    "kling-ai",
+    "video-generation",
+    "image-generation",
+    "audio-generation",
+    "multimodal",
+    "mcp",
+    "oauth"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "kling-ai": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
